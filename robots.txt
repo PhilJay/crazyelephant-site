@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://philjay.github.io/crazyelephant-site/sitemap.xml
