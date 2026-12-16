@@ -120,4 +120,52 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/press.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/press.html"/>
   </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/de/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/es/about.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/about.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/about.html"/>
+  </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/contact.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/de/contact.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+  </url>
+  <url>
+    <loc>https://philjay.github.io/crazyelephant-site/es/contact.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://philjay.github.io/crazyelephant-site/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://philjay.github.io/crazyelephant-site/es/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://philjay.github.io/crazyelephant-site/contact.html"/>
+  </url>
 </urlset>
